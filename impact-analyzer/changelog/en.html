@@ -20,6 +20,11 @@
 <h1>Release notes</h1>
 </section>
 <ol class="releases">
+<li class="release" id="v1.8.0">
+<h2><a href="#v1.8.0">1.8.0.202612141441</a></h2>
+<p class="date"><time datetime="2026-12-14">2026-12-14</time></p>
+<ul><li>Constructors without callers now list where their class is passed as X.class, e.g. in an annotation for a framework that creates it by reflection</li><li>Enums: adding or removing a constant now marks only that constant as changed, and methods reached through values() or valueOf() show that route</li><li>Fixed missed callers through generic interfaces cast unchecked, and XML or config class registrations linked to same-named classes in other packages</li><li>Report: jump targets are framed and flash, back to list returns to the clicked row, and merged rows get one numbered code button per method</li><li>Preset note &quot;Print screen unchanged&quot; is now &quot;Screen unchanged&quot;; added a preset for Facelets files that only define screen transitions</li></ul>
+</li>
 <li class="release" id="v1.7.0">
 <h2><a href="#v1.7.0">1.7.0.202612070712</a></h2>
 <p class="date"><time datetime="2026-12-07">2026-12-07</time></p>
