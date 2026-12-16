@@ -20,6 +20,11 @@
 <h1>更新履历</h1>
 </section>
 <ol class="releases">
+<li class="release" id="v1.8.2">
+<h2><a href="#v1.8.2">1.8.2.202612160721</a></h2>
+<p class="date"><time datetime="2026-12-16">2026-12-16</time></p>
+<ul><li>画面 EL 中像 #{bean.form.flag} 这样沿属性访问的表达式，现在会根据 Java 源码推出中间各段的类型，并把画面列为末端 getter、is 方法的调用方</li><li>faces-config 的画面跳转（navigation-case）现在会把来源画面中返回该 outcome（枚举常量或字符串）的 action 方法列为画面的入口</li><li>删除影响：后续 DDL 中 DROP 掉的表、列的外键和索引不再列出；并修正了无模式名的外键、带 ${schema} 的表名和 JPQL 连接的读取</li><li>缺陷检查：修正了匿名类等嵌套类中方法的问题被重复算作外层方法问题的情况</li><li>报告：EL 引用匹配到 is、set 方法时显示实际的方法名；并修正了多个标签页打开时验收记录的保存、重新导入、自动保存以及 PDF 导出的问题</li></ul>
+</li>
 <li class="release" id="v1.8.1">
 <h2><a href="#v1.8.1">1.8.1.202612150133</a></h2>
 <p class="date"><time datetime="2026-12-15">2026-12-15</time></p>

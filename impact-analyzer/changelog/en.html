@@ -20,6 +20,11 @@
 <h1>Release notes</h1>
 </section>
 <ol class="releases">
+<li class="release" id="v1.8.2">
+<h2><a href="#v1.8.2">1.8.2.202612160721</a></h2>
+<p class="date"><time datetime="2026-12-16">2026-12-16</time></p>
+<ul><li>Page EL that walks properties, like #{bean.form.flag}, now types each step from the Java sources and lists the page as a caller of the final getter</li><li>A faces-config navigation-case now enters at the action methods of its from-view page that return its outcome (an enum constant or a string)</li><li>Deletion impact: keys and indexes of tables or columns dropped by later DDL are left out; schema-less keys, ${schema} names and JPQL joins fixed</li><li>Defects: findings in methods of anonymous and other nested classes are no longer repeated under the enclosing method</li><li>Report: EL references matching is- or set- methods name that method; fixed saving, re-importing and auto-saving review records across tabs, and PDF export</li></ul>
+</li>
 <li class="release" id="v1.8.1">
 <h2><a href="#v1.8.1">1.8.1.202612150133</a></h2>
 <p class="date"><time datetime="2026-12-15">2026-12-15</time></p>
