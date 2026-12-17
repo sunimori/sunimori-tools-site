@@ -20,6 +20,11 @@
 <h1>Release notes</h1>
 </section>
 <ol class="releases">
+<li class="release" id="v1.8.3">
+<h2><a href="#v1.8.3">1.8.3.202612170028</a></h2>
+<p class="date"><time datetime="2026-12-17">2026-12-17</time></p>
+<ul><li>Changed methods found through XML and other files are no longer dropped when their type is outside the build path of that file&#39;s project</li><li>Deletion impact: a table created without a schema can be picked beside same-named tables in other schemas; a picked schema table finds its schema-less entity</li><li>Defects: calls in forEach, stream and similar lambdas in loops and null dereferences in local classes are reported again; files are checked in selection order</li><li>PDF export: overwriting a PDF on Linux and macOS keeps its permissions and owner; temporary folders left by an interrupted export are cleaned up</li><li>Report: the clean-up dialog no longer reopens while another tab is saving, and note presets can be picked right after the first note</li></ul>
+</li>
 <li class="release" id="v1.8.2">
 <h2><a href="#v1.8.2">1.8.2.202612160721</a></h2>
 <p class="date"><time datetime="2026-12-16">2026-12-16</time></p>
