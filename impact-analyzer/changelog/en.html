@@ -20,6 +20,11 @@
 <h1>Release notes</h1>
 </section>
 <ol class="releases">
+<li class="release" id="v1.8.4">
+<h2><a href="#v1.8.4">1.8.4.202612231537</a></h2>
+<p class="date"><time datetime="2026-12-24">2026-12-24</time></p>
+<ul><li>Analysis of large projects is faster: indexing, finding callers and finding uses of enum constants all take less time</li><li>Pages: faces-config navigation from JSP pages, concatenated targets and .jsf addresses are now read; with Quick, changed pages, scripts and SQL are traced too</li><li>Call tree no longer lists super calls in sibling classes as callers; database write risk now counts only the SQL of the affected code itself</li><li>Deletion impact now counts only direct references as places to change, tells JPA cascades from database cascades, and names SQL and XML files it could not read</li><li>Report: lists cut at their limit now say how many places are left out; half-written notes are kept, and closing the page asks first</li></ul>
+</li>
 <li class="release" id="v1.8.3">
 <h2><a href="#v1.8.3">1.8.3.202612170028</a></h2>
 <p class="date"><time datetime="2026-12-17">2026-12-17</time></p>
